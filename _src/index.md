@@ -1,5 +1,5 @@
 ---
 title: Home
-layout: base.njk
+layout: home.njk
 ---
-Trying out 11ty for the first time
+Welcome to the soon-to-be site for my tech issue website!

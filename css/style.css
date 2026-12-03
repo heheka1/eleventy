@@ -3,3 +3,21 @@ body {
     color: rgb(221, 206, 187);
     font-family: "Lucida Console", "Courier New", monospace;
 }
+
+
+
+
+.nav a {
+float: right;
+color:rgb(236, 187, 26);
+padding: 14px 16px;
+font-size: 20px;
+}
+
+section {
+    background: rgb(14, 97, 60);
+    color:black;
+    width: 90%;
+    margin: auto;
+    padding:1em;
+}
